@@ -1,8 +1,8 @@
 ## Leandro
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor IA`**
 
-Olá! Me chamo Leandro S. R. Brabo, tenho 48 anos e sou natural de Campinas. Sou entusiasta de tecnologia e de sistemas livres desde os anos 90, período em que sempre busquei desenvolver ferramentas para meu próprio uso. Hoje, com o apoio da Inteligência Artificial e do Linux, consigo transformar essas ideias em projetos reais — e sou muito grato à comunidade do software livre por tornar isso possível..
+Olá! Me chamo Leandro S. R. Brabo, tenho 48 anos e sou natural de Campinas. Sou entusiasta de tecnologia e de sistemas livres desde os anos 90, período em que sempre busquei desenvolver ferramentas para meu próprio uso. Hoje, com o apoio da IA e do Linux, consigo transformar essas ideias em projetos reais — e sou muito grato à comunidade do software livre por tornar isso possível..
 
 <p align="left">
     <a href="https://www.youtube.com/">

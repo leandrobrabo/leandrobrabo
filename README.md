@@ -1,21 +1,21 @@
 <div align="center">
-  
-  <!-- Banner (Opcional - você pode trocar o link por uma imagem sua) -->
-  <img src="https://vercel.app[Seu%20Nome]!&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-  <!-- Subtítulo dinâmico / Descrição curta -->
+  <!-- Banner com efeito de digitação -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+%5BSeu+Nome%5D!;Desenvolvedor+%7C+Entusiasta+de+Linux;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" width="100%" alt="Banner" />
+
+  <!-- Subtítulo -->
   <h3>🚀 Desenvolvedor | Entusiasta de Tecnologia & Linux | Sempre aprendendo</h3>
 
-  <!-- Badges de Redes Sociais (Substitua 'SEU-USUARIO' e 'SEU-EMAIL') -->
+  <!-- Badges de Redes Sociais -->
   <p>
-    <a href="https://linkedin.com" target="_blank">
-      <img src="https://shields.io" alt="LinkedIn" />
+    <a href="https://linkedin.com/in/SEU-USUARIO" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:SEU-EMAIL@exemplo.com" target="_blank">
-      <img src="https://shields.io" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://SEU-PORTFOLIO.com" target="_blank">
-      <img src="https://shields.io" alt="Portfólio" />
+      <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
     </a>
   </p>
 
@@ -23,46 +23,74 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-- 🔭 Atualmente trabalhando em **[Nome do Projeto ou Empresa]**
-- 🌱 Aprendendo mais sobre **[Tecnologia 1, Tecnologia 2]**
-- 💻 Apaixonado por código limpo, automação e sistemas open-source
-- 📫 Como falar comigo: **[seu-email@exemplo.com](mailto:seu-email@exemplo.com)**
-- ⚡ Curiosidade: **[Coloque um hobby ou fato interessante sobre você]**
+<table>
+  <tr>
+    <td width="60%">
+      <ul>
+        <li>🔭 Atualmente trabalhando em <strong><a href="https://github.com/SEU-USUARIO/SEU-PROJETO">Nome do Projeto ou Empresa</a></strong></li>
+        <li>🌱 Aprendendo mais sobre <strong>Tecnologia 1, Tecnologia 2</strong></li>
+        <li>💻 Apaixonado por código limpo, automação e sistemas open-source</li>
+        <li>📫 Como falar comigo: <strong><a href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a></strong></li>
+        <li>⚡ Curiosidade: <strong>Coloque um hobby ou fato interessante sobre você</strong></li>
+      </ul>
+    </td>
+    <td width="40%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&hide_border=true" alt="Estatísticas rápidas" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
-<div align="left">
-  <img src="https://jsdelivr.net" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="docker logo"  />
+<div align="center">
+
+  <!-- Linguagens -->
+  <h3>💻 Linguagens</h3>
+  <p>
+    <img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Linguagens" />
+  </p>
+
+  <!-- Ferramentas -->
+  <h3>🔧 Ferramentas</h3>
+  <p>
+    <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" alt="Ferramentas" />
+  </p>
+
 </div>
 
 ---
 
-### 📊 Estatísticas no GitHub
+## 📊 Estatísticas no GitHub
 
-<!-- IMPORTANTE: Substitua 'SEU-USUARIO-GITHUB' pelo seu nome de usuário real nos dois links abaixo -->
 <div align="center">
-  <img height="180em" src="https://vercel.app"/>
-  <img height="180em" src="https://vercel.app"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=7&theme=radical&hide_border=true" alt="Linguagens mais usadas" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=radical&hide_border=true" alt="Sequência de contribuições" />
+</div>
+
+---
+
+## 🏆 Troféus
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SEU-USUARIO&theme=radical&no-frame=true&row=1&column=6" alt="Troféus do GitHub" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com" alt="Contador de visitas" />
+
+  <!-- Contador de visitas -->
+  <img src="https://komarev.com/ghpvc/?username=SEU-USUARIO&label=Visualizações&color=0e75b6&style=flat" alt="Contador de visitas" />
+
+  <!-- Mensagem final -->
+  <p><em>⭐ Obrigado pela visita! Sinta-se à vontade para explorar meus repositórios.</em></p>
+
 </div>

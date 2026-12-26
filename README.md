@@ -1,10 +1,21 @@
 <div align="center">
 
-  <!-- Banner com efeito de digitação -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+%5BSeu+Nome%5D!;Desenvolvedor+%7C+Entusiasta+de+Linux;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" width="100%" alt="Banner" />
+  <!-- Foto de perfil com borda circular e sombra -->
+  <img src="https://github.com/SEU-USUARIO.png?size=200" 
+       width="160" 
+       height="160" 
+       alt="Foto de perfil"
+       style="border-radius: 50%; border: 4px solid #0e75b6; box-shadow: 0 0 25px rgba(14, 117, 182, 0.6);" />
 
-  <!-- Subtítulo -->
-  <h3>🚀 Desenvolvedor | Entusiasta de Tecnologia & Linux | Sempre aprendendo</h3>
+  <!-- Banner com efeito de digitação e contorno no texto (stroke) -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=36&pause=1000&color=FFFFFF&stroke=0E75B6&strokeWidth=2&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+%5BSeu+Nome%5D!;Desenvolvedor+%7C+Entusiasta+de+Linux;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" 
+       width="100%" 
+       alt="Banner" />
+
+  <!-- Subtítulo com contorno via text-shadow -->
+  <h3 style="color: #ffffff; text-shadow: 2px 2px 0 #0e75b6, -2px -2px 0 #0e75b6, 2px -2px 0 #0e75b6, -2px 2px 0 #0e75b6;">
+    🚀 Desenvolvedor | Entusiasta de Tecnologia &amp; Linux | Sempre aprendendo
+  </h3>
 
   <!-- Badges de Redes Sociais -->
   <p>
